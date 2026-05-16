@@ -1,0 +1,77 @@
+config-version: 2
+
+settings:
+  interval-seconds: 60
+  mode: sequential
+  no-repeat-random: true
+  prefix: "&8[&5Lite&dAnnounce&8] &f"
+  default-sound: "BLOCK_NOTE_BLOCK_PLING"
+
+announcements:
+  discord:
+    enabled: true
+    weight: 10
+    type: mixed
+    permission: ""
+    worlds: []
+    min-online: 0
+    time:
+      enabled: false
+      from: "00:00"
+      to: "23:59"
+      days: []
+      dates: []
+      exact-times: []
+    chat:
+      enabled: true
+      hover: "&dClick to join our Discord server."
+      click:
+        action: "open_url"
+        value: "https://discord.gg/server"
+      messages:
+        - "&8&m--------------------------------------------------"
+        - "<gradient:#8A2BE2:#FF55FF><bold>LiteAnnounce</bold></gradient> &8» &fJoin our Discord server: &#FF55FFdiscord.gg/server"
+        - "&8&m--------------------------------------------------"
+    title:
+      enabled: true
+      title: "&5&lLiteAnnounce"
+      subtitle: "&fJoin our Discord: &ddiscord.gg/server"
+      fade-in: 10
+      stay: 60
+      fade-out: 10
+    actionbar:
+      enabled: true
+      message: "&dDiscord &8» &fdiscord.gg/server"
+    bossbar:
+      enabled: true
+      message: "&5LiteAnnounce &8» &fJoin our Discord server!"
+      color: PURPLE
+      style: SOLID
+      seconds: 5
+    sound:
+      enabled: true
+      name: "BLOCK_NOTE_BLOCK_PLING"
+      volume: 1.0
+      pitch: 1.0
+  store:
+    enabled: true
+    weight: 5
+    type: chat
+    permission: ""
+    worlds: []
+    min-online: 0
+    time:
+      enabled: false
+      from: "00:00"
+      to: "23:59"
+      days: []
+      dates: []
+      exact-times: []
+    chat:
+      enabled: true
+      hover: "&dClick to open the store."
+      click:
+        action: "open_url"
+        value: "https://store.example.com"
+      messages:
+        - "&8[&#AA55FFStore&8] &fSupport the server at &#FF55FFstore.example.com"

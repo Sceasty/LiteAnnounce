@@ -1,0 +1,42 @@
+name: LiteAnnounce
+version: '1.0.0'
+main: dev.sceasty.liteannounce.LiteAnnouncePlugin
+author: sceasty
+api-version: '1.21'
+softdepend:
+  - PlaceholderAPI
+commands:
+  liteannounce:
+    description: Main LiteAnnounce command
+    aliases:
+      - la
+    usage: /liteannounce
+permissions:
+  liteannounce.admin:
+    description: Full LiteAnnounce access
+    default: op
+    children:
+      liteannounce.reload: true
+      liteannounce.gui: true
+      liteannounce.list: true
+      liteannounce.info: true
+      liteannounce.preview: true
+      liteannounce.announce: true
+      liteannounce.broadcast: true
+      liteannounce.toggle: true
+  liteannounce.reload:
+    default: op
+  liteannounce.gui:
+    default: op
+  liteannounce.list:
+    default: op
+  liteannounce.info:
+    default: op
+  liteannounce.preview:
+    default: op
+  liteannounce.announce:
+    default: op
+  liteannounce.broadcast:
+    default: op
+  liteannounce.toggle:
+    default: op

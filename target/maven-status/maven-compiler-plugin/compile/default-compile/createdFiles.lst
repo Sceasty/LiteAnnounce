@@ -1,0 +1,12 @@
+dev\sceasty\liteannounce\command\LiteAnnounceCommand.class
+dev\sceasty\liteannounce\LiteAnnouncePlugin.class
+dev\sceasty\liteannounce\api\LiteAnnounceAPI.class
+dev\sceasty\liteannounce\announcement\AnnouncementService.class
+dev\sceasty\liteannounce\storage\StatsService.class
+dev\sceasty\liteannounce\config\ConfigUpdater.class
+dev\sceasty\liteannounce\util\TextUtil.class
+dev\sceasty\liteannounce\api\event\AnnouncementSendEvent.class
+dev\sceasty\liteannounce\storage\PlayerSettingsService.class
+dev\sceasty\liteannounce\hook\PlaceholderHook.class
+dev\sceasty\liteannounce\announcement\Announcement.class
+dev\sceasty\liteannounce\gui\AnnouncementGui.class
